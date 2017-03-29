@@ -15,3 +15,5 @@ PUT /queue/down/:id - move user one place downin queue. Returns entire queue.
 PUT /queue/top/:id - move user to the top of the queue. Returns entire queue.
 
 PUT/queue/notify - notify the first user that has not been called yet from the queue. returns entire queue
+
+PUT /queue/config - update the following settings: numberOfMonitors/ notificationTimeoutInMinutes
