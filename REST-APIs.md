@@ -2,6 +2,8 @@ GET testInitData - initialized a queue with a few more patients that chairs
 
 GET /queue - retrieves the entire queue in proper order
 
+GET /queue/status - get indication whether there is an available spot
+
 POST /queue - adds a new user to the queue. will return the new user. if there is a noticationTime - it means that there is room and that the timer has started. otherwise, the user will have to wait for the notication
 
 DELETE /queue/:id - removes the user (both queue and timer if needed)
